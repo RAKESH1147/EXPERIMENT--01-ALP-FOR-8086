@@ -1,7 +1,7 @@
 # EXPERIMENT--01-ALP-FOR-8086
-Name :
-Roll no 
-Date of experiment :
+Name : RAKESH K S
+Roll no : 212224040264
+Date of experiment : 01/11/2026
 
 
 
@@ -79,25 +79,136 @@ Running The Emulator (emu8086) Intro 8086 Microprocessor Emulator, also known as
 
 ## Addition  of 8 bit ALP 
 
+```asm
+ORG 100H
+
+MOV AX, 0005H
+MOV BX, 0003H
+ADD AX, BX
+MOV [1200H], AX
+HLT
+```
+
 
 
 ## Output  
+
+<img width="1587" height="577" alt="image" src="https://github.com/user-attachments/assets/49cb0169-32ed-4a74-873e-6a6b7677f6da" />
+
  
 ## Subtraction   of 8 bit numbers  ALP 
+
+```asm
+ORG 100H
+
+MOV AX, 0009H
+MOV BX, 0004H
+SUB AX, BX
+MOV [1200H], AX
+HLT
+```
  
 ## Output  
+
+<img width="1597" height="696" alt="image" src="https://github.com/user-attachments/assets/29f4c916-251f-476f-94a1-4d5aeb2d17fb" />
+
 ## Multiplication alp 
+
+```asm
+ORG 100H
+
+MOV AX, 0005H
+MOV BX, 0003H
+MUL BX
+MOV [1200H], AX
+HLT
+```
  ## Output  
+
+<img width="1567" height="666" alt="image" src="https://github.com/user-attachments/assets/d770bd96-3d86-4a51-a906-d9d2aebd2ebc" />
 
 
 ## Division alp 
 
+```asm
+ORG 100H
+
+MOV AX, 0014H
+MOV BX, 0004H
+MOV DX, 0000H
+DIV BX
+MOV [1200H], AX
+HLT
+```
+
 ## Output  
+
+<img width="1561" height="668" alt="image" src="https://github.com/user-attachments/assets/712733a2-9505-4b9f-874b-88658d166d6a" />
+
+## AND Operation of 8 bit numbers ALP
+
+```asm
+ORG 100H
+
+MOV AX, 000CH
+MOV BX, 000AH
+AND AX, BX
+MOV [1200H], AX
+HLT
+```
+## Output
+
+<img width="1611" height="670" alt="image" src="https://github.com/user-attachments/assets/f18be592-5d0c-449a-b47d-9153b858e025" />
+
+## OR Operation of 8 bit numbers ALP
+
+```asm
+ORG 100H
+
+MOV AX, 000CH
+MOV BX, 000AH
+OR AX, BX
+MOV [1200H], AX
+HLT
+```
+## Output
+
+<img width="1671" height="685" alt="image" src="https://github.com/user-attachments/assets/85019352-170c-42fc-8e5a-4ef338f8e701" />
+
+## NOT Operation of 8 bit numbers ALP
+
+```asm
+ORG 100H
+
+MOV AX, 000FH
+NOT AX
+MOV [1200H], AX
+HLT
+```
+## Output
+
+<img width="1581" height="671" alt="image" src="https://github.com/user-attachments/assets/c9f0ea33-f97f-4473-9798-8b7dec507a7c" />
+
+## XOR Operation of 8 bit numbers ALP
+
+```asm
+ORG 100H
+
+MOV AX, 000CH
+MOV BX, 000AH
+XOR AX, BX
+MOV [1200H], AX
+HLT
+```
+
+## Output
+
+<img width="1596" height="698" alt="image" src="https://github.com/user-attachments/assets/e617809c-19c6-4899-aca2-49d552ebbffd" />
 
 
 ## Result :
  
-
+The execution of ALP on fundamental arithmetic and logical operations is completed successfully.
 
 
 
