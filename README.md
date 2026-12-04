@@ -77,7 +77,7 @@ Running The Emulator (emu8086) Intro 8086 Microprocessor Emulator, also known as
 
 ## Programs for arithmetic  operations
 
-## Addition  of 8 bit ALP 
+## Addition  of 16 bit ALP 
 
 ```asm
 ORG 100H
@@ -96,7 +96,7 @@ HLT
 <img width="1587" height="577" alt="image" src="https://github.com/user-attachments/assets/49cb0169-32ed-4a74-873e-6a6b7677f6da" />
 
  
-## Subtraction   of 8 bit numbers  ALP 
+## Subtraction   of 16 bit numbers  ALP 
 
 ```asm
 ORG 100H
@@ -145,7 +145,7 @@ HLT
 
 <img width="1561" height="668" alt="image" src="https://github.com/user-attachments/assets/712733a2-9505-4b9f-874b-88658d166d6a" />
 
-## AND Operation of 8 bit numbers ALP
+## AND Operation of 16 bit numbers ALP
 
 ```asm
 ORG 100H
@@ -160,7 +160,7 @@ HLT
 
 <img width="1611" height="670" alt="image" src="https://github.com/user-attachments/assets/f18be592-5d0c-449a-b47d-9153b858e025" />
 
-## OR Operation of 8 bit numbers ALP
+## OR Operation of 16 bit numbers ALP
 
 ```asm
 ORG 100H
@@ -175,7 +175,7 @@ HLT
 
 <img width="1671" height="685" alt="image" src="https://github.com/user-attachments/assets/85019352-170c-42fc-8e5a-4ef338f8e701" />
 
-## NOT Operation of 8 bit numbers ALP
+## NOT Operation of 16 bit numbers ALP
 
 ```asm
 ORG 100H
@@ -189,7 +189,7 @@ HLT
 
 <img width="1581" height="671" alt="image" src="https://github.com/user-attachments/assets/c9f0ea33-f97f-4473-9798-8b7dec507a7c" />
 
-## XOR Operation of 8 bit numbers ALP
+## XOR Operation of 16 bit numbers ALP
 
 ```asm
 ORG 100H
