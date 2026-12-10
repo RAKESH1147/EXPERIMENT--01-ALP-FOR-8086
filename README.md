@@ -1,7 +1,7 @@
 # EXPERIMENT--01-ALP-FOR-8086
-Name : RAKESH K S
-Roll no : 212224040264
-Date of experiment : 01/11/2026
+# Name : RAKESH K S
+# Roll no : 212224040264
+# Date of experiment : 01/11/2026
 
 
 
@@ -147,61 +147,97 @@ HLT
 
 ```asm
 ORG 100H
-
-MOV AX, 000CH
-MOV BX, 000AH
-AND AX, BX
-MOV [1200H], AX
+MOV BX, 0005H
+MOV CX, 0003H
+AND BX, CX
 HLT
 ```
 ## Output
+<img width="1917" height="1080" alt="image" src="https://github.com/user-attachments/assets/1a79b376-d367-4073-9790-d99be0c077f3" />
 
-<img width="1611" height="670" alt="image" src="https://github.com/user-attachments/assets/f18be592-5d0c-449a-b47d-9153b858e025" />
+## NAND Operation of 16 bit numbers ALP
+```
+ORG 100H
+MOV BX, 0005H
+MOV CX, 0003H
+AND BX, CX
+NOT BX
+HLT
+```
+## Output
+<img width="1917" height="1072" alt="image" src="https://github.com/user-attachments/assets/d19fd7a6-c47d-4bff-91f3-0f7a60cc7628" />
 
 ## OR Operation of 16 bit numbers ALP
 
 ```asm
 ORG 100H
-
-MOV AX, 000CH
-MOV BX, 000AH
-OR AX, BX
-MOV [1200H], AX
+MOV BX, 0005H
+MOV CX, 0003H
+OR BX, CX
 HLT
 ```
 ## Output
 
-<img width="1671" height="685" alt="image" src="https://github.com/user-attachments/assets/85019352-170c-42fc-8e5a-4ef338f8e701" />
+<img width="1917" height="1067" alt="image" src="https://github.com/user-attachments/assets/ac220774-89e4-4be7-b012-3139571c5c2f" />
 
-## NOT Operation of 16 bit numbers ALP
 
-```asm
+## NOR Operation of 16 bit numbers ALP
+```
 ORG 100H
-
-MOV AX, 000FH
-NOT AX
-MOV [1200H], AX
+MOV BX, 0005H
+MOV CX, 0003H
+OR BX, CX
+NOT BX
 HLT
 ```
 ## Output
-
-<img width="1581" height="671" alt="image" src="https://github.com/user-attachments/assets/c9f0ea33-f97f-4473-9798-8b7dec507a7c" />
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/78a275e2-3c89-4d79-8d58-dc66f3674b00" />
 
 ## XOR Operation of 16 bit numbers ALP
 
 ```asm
 ORG 100H
-
-MOV AX, 000CH
-MOV BX, 000AH
-XOR AX, BX
-MOV [1200H], AX
+MOV BX, 0005H
+MOV CX, 0003H
+XOR BX, CX
 HLT
 ```
 
 ## Output
 
-<img width="1596" height="698" alt="image" src="https://github.com/user-attachments/assets/e617809c-19c6-4899-aca2-49d552ebbffd" />
+<img width="1917" height="1067" alt="image" src="https://github.com/user-attachments/assets/581c16bb-324f-4bbc-88ac-d2caff9dc6a2" />
+
+## XOR Operation of 16 bit numbers ALP
+
+```asm
+ORG 100H
+MOV BX, 0005H
+MOV CX, 0003H
+XOR BX, CX
+HLT
+```
+
+## Output
+
+<img width="1917" height="1067" alt="image" src="https://github.com/user-attachments/assets/581c16bb-324f-4bbc-88ac-d2caff9dc6a2" />
+
+## EX-NOR Operation of 16 bit numbers ALP
+
+```asm
+ORG 100H
+MOV BX, 0005H
+MOV CX, 0003H
+XOR BX, CX
+NOT BX
+HLT
+```
+
+## Output
+<img width="1917" height="1066" alt="image" src="https://github.com/user-attachments/assets/85d4de98-5c79-40b8-be9f-77a44edfb3c9" />
+
+
+
+
 
 
 ## Result :
