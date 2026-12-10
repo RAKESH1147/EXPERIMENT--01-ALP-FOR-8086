@@ -207,19 +207,6 @@ HLT
 
 <img width="1917" height="1067" alt="image" src="https://github.com/user-attachments/assets/581c16bb-324f-4bbc-88ac-d2caff9dc6a2" />
 
-## XOR Operation of 16 bit numbers ALP
-
-```asm
-ORG 100H
-MOV BX, 0005H
-MOV CX, 0003H
-XOR BX, CX
-HLT
-```
-
-## Output
-
-<img width="1917" height="1067" alt="image" src="https://github.com/user-attachments/assets/581c16bb-324f-4bbc-88ac-d2caff9dc6a2" />
 
 ## EX-NOR Operation of 16 bit numbers ALP
 
