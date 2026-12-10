@@ -81,69 +81,67 @@ Running The Emulator (emu8086) Intro 8086 Microprocessor Emulator, also known as
 
 ```asm
 ORG 100H
-
-MOV AX, 0005H
-MOV BX, 0003H
+MOV AX, [1000H]
+MOV BX, [1002H]
 ADD AX, BX
-MOV [1200H], AX
+MOV [1004H], AX
 HLT
 ```
 
 
 
 ## Output  
+<img width="1916" height="1046" alt="image" src="https://github.com/user-attachments/assets/4ad265ed-a8d4-47a9-a0db-f7703884c2e3" />
 
-<img width="1587" height="577" alt="image" src="https://github.com/user-attachments/assets/49cb0169-32ed-4a74-873e-6a6b7677f6da" />
+
 
  
 ## Subtraction   of 16 bit numbers  ALP 
 
 ```asm
 ORG 100H
-
-MOV AX, 0009H
-MOV BX, 0004H
+MOV AX, [1000H]
+MOV BX, [1002H]
 SUB AX, BX
-MOV [1200H], AX
+MOV [1004H], AX
 HLT
 ```
  
 ## Output  
 
-<img width="1597" height="696" alt="image" src="https://github.com/user-attachments/assets/29f4c916-251f-476f-94a1-4d5aeb2d17fb" />
+<img width="1917" height="1042" alt="image" src="https://github.com/user-attachments/assets/e40fd163-0c66-451d-907e-aebe20901f7a" />
 
 ## Multiplication alp 
 
 ```asm
 ORG 100H
-
-MOV AX, 0005H
-MOV BX, 0003H
+MOV AX, [1000H]
+MOV BX, [1002H]
 MUL BX
-MOV [1200H], AX
+MOV [1004H], AX
 HLT
 ```
  ## Output  
 
-<img width="1567" height="666" alt="image" src="https://github.com/user-attachments/assets/d770bd96-3d86-4a51-a906-d9d2aebd2ebc" />
+<img width="1917" height="1072" alt="image" src="https://github.com/user-attachments/assets/6b16a8e3-a97a-492e-b831-56a018cb1ad5" />
 
 
 ## Division alp 
 
 ```asm
 ORG 100H
-
-MOV AX, 0014H
-MOV BX, 0004H
-MOV DX, 0000H
+MOV AX, [1000H]
+MOV BX, [1002H]
+XOR DX, DX
 DIV BX
-MOV [1200H], AX
+MOV [1004H], AX
 HLT
 ```
 
 ## Output  
 
-<img width="1561" height="668" alt="image" src="https://github.com/user-attachments/assets/712733a2-9505-4b9f-874b-88658d166d6a" />
+<img width="1917" height="1088" alt="image" src="https://github.com/user-attachments/assets/4e475fd4-677d-4608-b22c-89747664429a" />
+
 
 ## AND Operation of 16 bit numbers ALP
 
