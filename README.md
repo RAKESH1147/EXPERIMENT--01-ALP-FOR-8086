@@ -113,7 +113,7 @@ HLT
 
 ## Multiplication alp 
 
-```
+```asm
 ORG 100H
 MOV AX, [1000H]
 MOV BX, [1002H]
