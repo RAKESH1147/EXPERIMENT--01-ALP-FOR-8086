@@ -113,17 +113,19 @@ HLT
 
 ## Multiplication alp 
 
-```asm
+```
 ORG 100H
 MOV AX, [1000H]
 MOV BX, [1002H]
 MUL BX
 MOV [1004H], AX
+MOV [1006H], DX
 HLT
 ```
  ## Output  
+ 
+<img width="1917" height="1091" alt="image" src="https://github.com/user-attachments/assets/5f1a1958-025a-477a-b7be-e40dcb809695" />
 
-<img width="1917" height="1072" alt="image" src="https://github.com/user-attachments/assets/6b16a8e3-a97a-492e-b831-56a018cb1ad5" />
 
 
 ## Division alp 
@@ -135,12 +137,14 @@ MOV BX, [1002H]
 XOR DX, DX
 DIV BX
 MOV [1004H], AX
+MOV [1006H], DX
 HLT
 ```
 
 ## Output  
 
-<img width="1917" height="1088" alt="image" src="https://github.com/user-attachments/assets/4e475fd4-677d-4608-b22c-89747664429a" />
+<img width="1917" height="1083" alt="image" src="https://github.com/user-attachments/assets/bfd7ba8b-52f5-4988-9c21-faa84b3755a6" />
+
 
 
 ## AND Operation of 16 bit numbers ALP
