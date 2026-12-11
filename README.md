@@ -126,6 +126,7 @@ HLT
  
 <img width="1917" height="1091" alt="image" src="https://github.com/user-attachments/assets/5f1a1958-025a-477a-b7be-e40dcb809695" />
 
+<img width="1917" height="1082" alt="image" src="https://github.com/user-attachments/assets/d57b5aaf-9e47-498d-b991-5226c80bc05b" />
 
 
 ## Division alp 
